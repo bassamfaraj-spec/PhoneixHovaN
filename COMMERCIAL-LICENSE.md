@@ -1,22 +1,22 @@
 # PhoenixHovaN Commercial License — Standard Terms
 
-Version 1.3, effective December 30, 2026.
+Version 1.4, effective December 30, 2026.
 
 These terms apply when you buy a commercial license for a PhoenixHovaN
 creative work through a checkout link on
-https://phoenixhovan.ample.run/buy.html (PayPal, Shopify or Stripe), or by
-written order. Your order confirmation together with these terms forms the
-license agreement.
+https://phoenixhovan.ample.run/buy.html (PayPal, Shopify or Stripe), by
+invoice, or by written order. Your order confirmation or paid invoice,
+together with these terms, forms the license agreement.
 
 **Licensor:** Bassam S. Faraj Jr. ("Licensor"). **Licensee:** the person or
-organization named at checkout ("you").
+organization named at checkout or on the invoice ("you").
 
 ## 1. Grant
 
 On receipt of full payment, Licensor grants you a **non-exclusive,
 worldwide, perpetual, non-transferable** license to use the work or works
-named in your order (the "Work") for commercial purposes within the scope of
-the tier you bought:
+named in your order or invoice (the "Work") for commercial purposes within
+the scope of the tier you bought:
 
 | Tier | Scope |
 |---|---|
@@ -24,8 +24,8 @@ the tier you bought:
 | **Extended** | Unlimited projects by one organization and its subsidiaries. |
 | **Exclusive or buyout** | By separate signed agreement only. Contact Licensor before purchasing. |
 
-The tier is shown on the checkout item. If no tier is shown, the purchase is
-a Single-project license.
+The tier is shown on the checkout item or invoice. If no tier is shown, the
+purchase is a Single-project license.
 
 ## 2. What the license covers, by type of work
 
@@ -71,10 +71,10 @@ in the underlying Work.
 
 ## 5. Payment, delivery and records
 
-The license starts when payment is confirmed by the payment provider.
-Licensor will send a license confirmation that references your order number.
-Keep it as proof of license. Refunds are covered in
-[TERMS-OF-SALE.md](TERMS-OF-SALE.md).
+The license starts when payment is confirmed by the payment provider, or
+when your invoice is paid in full. Licensor will send a license confirmation
+that references your order or invoice number. Keep it as proof of license.
+Refunds are covered in [TERMS-OF-SALE.md](TERMS-OF-SALE.md).
 
 ## 6. Warranty and limitation of liability
 
