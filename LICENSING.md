@@ -59,4 +59,5 @@ repository.
 
 No trademark license is granted. The codenames and "PhoenixHovaN" or
 "PhoneixHovaN" may not be used as the name of your product or company
-without permission.
+without permission. The exception: a [commercial license](COMMERCIAL-LICENSE.md)
+lets you use the title of the work you license to name what you make under it.
