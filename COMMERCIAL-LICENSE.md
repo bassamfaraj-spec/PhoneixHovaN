@@ -1,6 +1,6 @@
 # PhoenixHovaN Commercial License — Standard Terms
 
-Version 1.0, effective December 7, 2026.
+Version 1.1, effective December 30, 2026.
 
 These terms apply when you buy a commercial license for a PhoenixHovaN
 creative work through a checkout link on
