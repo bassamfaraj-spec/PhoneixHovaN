@@ -1,51 +1,51 @@
 # PhoenixHovaN — Press Kit
 
-> Fill in the `TODO` items with project specifics before publishing.
-
 ## About
 
 **PhoenixHovaN** is a multi-domain creative studio by Bassam S. Faraj Jr.
-The code is open source under MIT. The creative works are free for
-non-commercial use under CC BY-NC 4.0, and commercial licenses are available.
-It is built up close and kept personal, and every project in the family stays autonomous.
+It spans music, film, visual art, software and sport, and includes the After
+Hours Republic animated film and music universe. The code is open source
+under MIT. The creative works are free for non-commercial use under
+CC BY-NC 4.0, and commercial licenses are available.
 
-- **Tagline:** TODO – one line that says what PhoenixHovaN does.
-- **Status:** Entering launch stages.
+- **Tagline:** Original music, film, art, code and sport, open to share and licensed to build on.
+- **Status:** Launched: public portfolio, licensing and purchase page live.
+- **Website:** https://phoenixhovan.ample.run
 - **Repository:** https://github.com/bassamfaraj-spec/PhoneixHovaN
 - **Licenses:** MIT (code) · CC BY-NC 4.0 (creative works) · commercial licenses (see [COMMERCIAL-LICENSE.md](../COMMERCIAL-LICENSE.md))
-- **Creator:** Bassam Faraj ([@bassamfaraj-spec](https://github.com/bassamfaraj-spec))
+- **Creator:** Bassam S. Faraj Jr. ([@bassamfaraj-spec](https://github.com/bassamfaraj-spec))
 
 ## Features
 
-- TODO – headline feature 1 (what it does, why it matters)
-- TODO – headline feature 2
-- TODO – headline feature 3
-- Clear licensing: the code is MIT; the creative works are free for non-commercial use with credit, and commercial use needs a paid license.
-- Autonomous by design: each project stands on its own, with no forced coupling.
+- **Six original projects**, each a finished, usable piece: the song *Neon Echo*, the screenplay *Copper Comet*, the generative art *Glass Horizon*, the tested CLI *Silent Static*, the sport *Wild Marathon*, and the *After Hours Republic* production system.
+- **A production pipeline in the open:** After Hours Republic ships with a franchise bible, Final Cut and Logic workflows, distribution and A&R packets, and CI that validates and packages the production files.
+- **Clear licensing:** free for non-commercial use with credit; a standard commercial license can be bought directly on the website.
+- **Autonomous by design:** each project stands on its own, with no forced coupling.
 
 ## Collaboration
 
-We welcome contributors, early testers and partners.
-
 - **Contribute:** open an issue or pull request on GitHub.
-- **Build together:** share ideas through issues and discussions.
-- **Partner or press:** TODO – contact email or link.
-- **Ground rules:** respect each project's autonomy and license, credit the work, and keep changes focused.
+- **License a work:** https://phoenixhovan.ample.run/buy.html
+- **Partner or press:** open an issue titled "Press" or "Partnership" at https://github.com/bassamfaraj-spec/PhoneixHovaN/issues
+- **Ground rules:** respect each project's license, credit the work, and keep changes focused.
 
-## What's to Come
+## What's to come
 
 | Stage | Focus |
-|-------|-------|
-| Now | Launch: press kit, public announcement, first feedback |
-| Next | Stabilise core features from community feedback |
-| Later | Integrations, docs and examples, wider collaboration |
-
-TODO – replace with the real roadmap and dates.
+|---|---|
+| Now (December 2026) | Launch: licensing, purchase links and the After Hours Republic package |
+| Next (Q1 2027) | Record and release Neon Echo; a proof-of-concept scene for After Hours Republic |
+| Later (2027) | Distributor and A&R outreach, more works across all six domains |
 
 ## Boilerplate (copy/paste)
 
-> PhoenixHovaN is a project by Bassam Faraj, now entering its launch stage. Its code is MIT-licensed, its creative works are free for non-commercial use under CC BY-NC 4.0, and commercial licenses are available at phoenixhovan.ample.run. TODO – one sentence on what it does.
+> PhoenixHovaN is a multi-domain creative studio by Bassam S. Faraj Jr., with
+> original music, film, art, software and sport, including the After Hours
+> Republic animated universe. Its code is MIT-licensed, its creative works are
+> free for non-commercial use under CC BY-NC 4.0, and commercial licenses are
+> available at phoenixhovan.ample.run.
 
 ## Assets
 
-- Logo and screenshots: TODO – add to `docs/assets/`.
+- Concept poster: [production/final-cut-system/04_AI_Generated_Media/Stills/AHR_CONCEPT_Poster_v001.png](https://phoenixhovan.ample.run/production/final-cut-system/04_AI_Generated_Media/Stills/AHR_CONCEPT_Poster_v001.png) (AI-generated concept art)
+- Artwork: [art/glass-horizon/artwork_001.svg](../art/glass-horizon/artwork_001.svg), [artwork_002.svg](../art/glass-horizon/artwork_002.svg)
