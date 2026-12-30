@@ -27,5 +27,3 @@ commercial licenses through checkout links on https://phoenixhovan.ample.run.
    force when you bought apply to your purchase.
 9. **Contact.** Reply to your order confirmation, or open an issue at
    https://github.com/bassamfaraj-spec/PhoneixHovaN/issues.
-
-Governing law: **[OWNER TO SPECIFY]**, USA.
