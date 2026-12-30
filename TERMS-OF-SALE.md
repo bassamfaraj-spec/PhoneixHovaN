@@ -25,5 +25,5 @@ commercial licenses through checkout links on https://phoenixhovan.ample.run.
    cancelled.
 8. **Changes.** We may update these terms for future purchases. The terms in
    force when you bought apply to your purchase.
-9. **Contact.** Reply to your order confirmation, or open an issue at
-   https://github.com/bassamfaraj-spec/PhoneixHovaN/issues.
+9. **Contact.** Reply to your order confirmation, or email
+   bassam@phoenixhovan.com.
