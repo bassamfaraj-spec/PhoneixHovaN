@@ -1,6 +1,6 @@
 # Terms of Sale
 
-Effective December 7, 2026. These terms cover purchases of PhoenixHovaN
+Effective December 30, 2026. These terms cover purchases of PhoenixHovaN
 commercial licenses through checkout links on https://phoenixhovan.ample.run.
 
 1. **What you are buying.** A commercial license under
