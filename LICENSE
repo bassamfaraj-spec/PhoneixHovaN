@@ -1,6 +1,34 @@
+PhoenixHovaN — license summary
+================================
+
+This repository is dual-licensed by type of content. LICENSING.md lists
+the license for every path.
+
+1. SOFTWARE — MIT License (full text below; also LICENSES/MIT.txt)
+   tech/, art/glass-horizon/generate_art.py and .vscode/
+
+2. CREATIVE WORKS — Creative Commons Attribution-NonCommercial 4.0
+   International (CC BY-NC 4.0); full legal code in
+   LICENSES/CC-BY-NC-4.0.txt and at
+   https://creativecommons.org/licenses/by-nc/4.0/legalcode
+   Everything else: music, film, the rendered art, the sports rulebook
+   and documentation.
+   Copyright (c) 2026 Bassam S. Faraj Jr.
+
+   Commercial use of the creative works needs a paid commercial license.
+   See COMMERCIAL-LICENSE.md, or buy one at
+   https://phoenixhovan.ample.run/buy.html
+
+3. EARLIER VERSIONS. Through commit 9cc0972 (October 30, 2026), every file
+   in this repository was released under the MIT License. Copies of those
+   versions remain available under MIT. This change applies to versions
+   published from December 7, 2026 onward.
+
+-----------------------------------------------------------------------
+
 MIT License
 
-Copyright (c) 2026 PhoneixHovaN contributors
+Copyright (c) 2026 Bassam S. Faraj Jr. and PhoenixHovaN contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

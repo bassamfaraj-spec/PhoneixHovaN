@@ -2,7 +2,7 @@
 
 Given a domain (music, film, art, tech, sports) and an optional seed, it
 produces a randomized project codename plus a short creative brief. Used to
-kick off new work across the PhoneixHovaN portfolio without ever staring at
+kick off new work across the PhoenixHovaN portfolio without ever staring at
 a blank page.
 """
 

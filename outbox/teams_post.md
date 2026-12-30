@@ -9,10 +9,11 @@ to match your actual Teams workspace)
 
 ---
 
-🚀 **New portfolio drop — PhoneixHovaN**
+🚀 **New portfolio drop — PhoenixHovaN**
 
 Five original pieces, one per domain, all under randomized working
-codenames and MIT-licensed for free use/remix/distribution:
+codenames. The code is MIT. The creative works are free for non-commercial
+use with credit (CC BY-NC 4.0), and commercial licenses are for sale:
 
 - 🎵 Music — **Neon Echo** (original synthwave song)
 - 🎬 Film — **Copper Comet** (short-film screenplay)

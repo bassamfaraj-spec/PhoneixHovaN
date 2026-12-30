@@ -6,22 +6,23 @@
 > yourself.
 
 **To:** bryan@neon.tech
-**Subject:** "Neon Echo" — original track from the PhoneixHovaN portfolio
+**Subject:** "Neon Echo" — original track from the PhoenixHovaN portfolio
 
 ---
 
 Hi Bryan,
 
 Sharing an original song called **"Neon Echo"** from a small creative
-portfolio project (PhoneixHovaN) — thought the name might catch your eye
+portfolio project (PhoenixHovaN) — thought the name might catch your eye
 given Neon. It's a synthwave/alt-pop track: full lyrics, chord chart, and
 production notes are attached / linked below.
 
 Repo: https://github.com/bassamfaraj-spec/PhoneixHovaN
 Song file: music/neon-echo/song.md
 
-Licensed under MIT — free to use, remix, or share further with
-attribution.
+Licensed under CC BY-NC 4.0 — free to share and adapt for non-commercial use
+with credit. Commercial use needs a paid license:
+https://phoenixhovan.ample.run/buy.html
 
 Best,
 [Your name]

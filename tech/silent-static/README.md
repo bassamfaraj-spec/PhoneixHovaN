@@ -17,5 +17,6 @@ cd tech/silent-static
 python3 -m pytest tests/ -v
 ```
 
-Licensed under the repository's root [LICENSE](../../LICENSE) (MIT) — free
-to use, modify, and distribute with attribution.
+Licensed under the [MIT License](../../LICENSES/MIT.txt) — free to use,
+modify, and distribute, including commercially. See
+[LICENSING.md](../../LICENSING.md).
