@@ -1,6 +1,6 @@
 # PhoenixHovaN Commercial License — Standard Terms
 
-Version 1.2, effective December 30, 2026.
+Version 1.3, effective December 30, 2026.
 
 These terms apply when you buy a commercial license for a PhoenixHovaN
 creative work through a checkout link on
@@ -53,11 +53,13 @@ a Single-project license.
    script or artwork files themselves, or including them in a stock library.
 3. **Titles and names.** You may use the Work's title to name what you make
    under this license, such as your release, film, product or league. This
-   gives you no exclusive right to the title, so do not register it as a
-   trademark or use it as your company name without separate permission. Do
-   not use "PhoneixHovaN", "PhoenixHovaN" or the codename of a work you have
-   not licensed as your product, company or brand name without separate
-   permission.
+   permission does not cover After Hours Republic: using that title to name
+   anything takes a separate signed agreement, though the credit in item 1
+   still applies. You get no exclusive right to any title, so do not register
+   a title as a trademark or use it as your company name without separate
+   permission. Do not use "PhoneixHovaN", "PhoenixHovaN" or the codename of a
+   work you have not licensed as your product, company or brand name without
+   separate permission.
 4. **Lawful use.** Do not use the Work in unlawful or defamatory content, or
    in a way that implies endorsement by Licensor.
 
