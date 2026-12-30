@@ -50,6 +50,7 @@ say if you changed anything.
 ## General notes
 - Codenames are working titles. No trademark rights are licensed, so do not
   use them as your brand. The exception: a commercial license lets you use the
-  title of the work you license to name what you make under it.
+  title of the work you license to name what you make under it. That does not
+  cover After Hours Republic, whose title takes a separate signed agreement.
 - Copies obtained from versions through commit `9cc0972` (October 30, 2026)
   remain available under MIT.
