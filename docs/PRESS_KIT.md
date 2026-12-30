@@ -18,8 +18,8 @@ CC BY-NC 4.0, and commercial licenses are available.
 ## Features
 
 - **Six original projects**, each a finished, usable piece: the song *Neon Echo*, the screenplay *Copper Comet*, the generative art *Glass Horizon*, the tested CLI *Silent Static*, the sport *Wild Marathon*, and the *After Hours Republic* production system.
-- **A production pipeline in the open:** After Hours Republic ships with a franchise bible, Final Cut and Logic workflows, distribution and A&R packets, and CI that validates and packages the production files.
-- **Clear licensing:** free for non-commercial use with credit; a standard commercial license can be bought directly on the website.
+- **A production pipeline in the open:** After Hours Republic ships with a franchise bible, Final Cut and Logic workflows, and distribution and A&R packets, all [on the website](https://phoenixhovan.ample.run/production/index.html).
+- **Clear licensing:** free for non-commercial use with credit; a standard commercial license can be requested on the website.
 - **Autonomous by design:** each project stands on its own, with no forced coupling.
 
 ## Collaboration
