@@ -9,7 +9,7 @@ to match your actual Teams workspace)
 
 ---
 
-🚀 **New portfolio drop — PhoneixHovaN**
+🚀 **New portfolio drop — PhoenixHovaN**
 
 Five original pieces, one per domain, all under randomized working
 codenames and MIT-licensed for free use/remix/distribution:

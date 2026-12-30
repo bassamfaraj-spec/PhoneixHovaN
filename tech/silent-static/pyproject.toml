@@ -1,7 +1,7 @@
 [project]
 name = "silent-static"
 version = "0.1.0"
-description = "Randomized creative codename and brief generator for the PhoneixHovaN portfolio."
+description = "Randomized creative codename and brief generator for the PhoenixHovaN portfolio."
 requires-python = ">=3.9"
 license = { text = "MIT" }
 

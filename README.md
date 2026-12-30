@@ -1,4 +1,4 @@
-# PhoneixHovaN — Multi-Domain Creative Portfolio
+# PhoenixHovaN — Multi-Domain Creative Portfolio
 
 An original body of creative and technical work spanning music, film, visual
 art, technology, and sports. Every project ships under a randomized working

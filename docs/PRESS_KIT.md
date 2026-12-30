@@ -1,13 +1,13 @@
-# PhoneixHovaN — Press Kit
+# PhoenixHovaN — Press Kit
 
 > Fill in the `TODO` items with project specifics before publishing.
 
 ## About
 
-**PhoneixHovaN** is an open-source project released under the MIT License.
+**PhoenixHovaN** is an open-source project released under the MIT License.
 It is built up close and kept personal, and every project in the family stays autonomous.
 
-- **Tagline:** TODO – one line that says what PhoneixHovaN does.
+- **Tagline:** TODO – one line that says what PhoenixHovaN does.
 - **Status:** Entering launch stages.
 - **Repository:** https://github.com/bassamfaraj-spec/PhoneixHovaN
 - **License:** MIT (see [LICENSE](../LICENSE))
@@ -42,7 +42,7 @@ TODO – replace with the real roadmap and dates.
 
 ## Boilerplate (copy/paste)
 
-> PhoneixHovaN is an open-source, MIT-licensed project by Bassam Faraj, now entering its launch stage. TODO – one sentence on what it does.
+> PhoenixHovaN is an open-source, MIT-licensed project by Bassam Faraj, now entering its launch stage. TODO – one sentence on what it does.
 
 ## Assets
 
