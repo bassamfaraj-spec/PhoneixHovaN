@@ -87,9 +87,9 @@ compliance with these terms before termination are not affected.
 
 ## 8. General
 
-Governing law and venue: **[OWNER TO SPECIFY: state and county]**, USA. These
-terms are the entire agreement for a standard purchase, and any change must
-be in writing. If any provision is unenforceable, the rest remain in effect.
+These terms are the entire agreement for a standard purchase, and any change
+must be in writing. If any provision is unenforceable, the rest remain in
+effect.
 
 Questions or exclusive deals: open a request at
 https://github.com/bassamfaraj-spec/PhoneixHovaN/issues titled "Commercial
