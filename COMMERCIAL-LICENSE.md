@@ -91,6 +91,5 @@ These terms are the entire agreement for a standard purchase, and any change
 must be in writing. If any provision is unenforceable, the rest remain in
 effect.
 
-Questions or exclusive deals: open a request at
-https://github.com/bassamfaraj-spec/PhoneixHovaN/issues titled "Commercial
-license", or reply to your order confirmation.
+Questions or exclusive deals: email bassam@phoenixhovan.com, or reply to your
+order confirmation.
