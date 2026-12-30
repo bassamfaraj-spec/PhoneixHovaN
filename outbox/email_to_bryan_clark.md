@@ -20,8 +20,9 @@ production notes are attached / linked below.
 Repo: https://github.com/bassamfaraj-spec/PhoneixHovaN
 Song file: music/neon-echo/song.md
 
-Licensed under MIT — free to use, remix, or share further with
-attribution.
+Licensed under CC BY-NC 4.0 — free to share and adapt for non-commercial use
+with credit. Commercial use needs a paid license:
+https://phoenixhovan.ample.run/buy.html
 
 Best,
 [Your name]

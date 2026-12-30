@@ -14,5 +14,9 @@ Included renders:
 
 Change `--seed` for infinite variations of the same concept.
 
-Licensed under the repository's root [LICENSE](../../LICENSE) (MIT) — free
-to use, remix, print, and distribute with attribution.
+The rendered artworks (`artwork_*.svg`) are licensed under
+[CC BY-NC 4.0](../../LICENSES/CC-BY-NC-4.0.txt) — free for non-commercial use
+with credit; prints, merch and other commercial use need a paid license
+([COMMERCIAL-LICENSE.md](../../COMMERCIAL-LICENSE.md)). The generator script
+`generate_art.py` is [MIT](../../LICENSES/MIT.txt). See
+[LICENSING.md](../../LICENSING.md).
