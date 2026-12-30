@@ -7,8 +7,8 @@ https://phoenixhovan.ample.run, or by invoice.
 1. **What you are buying.** A commercial license under
    [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) for the work and tier
    named in the checkout item or on your invoice. The works themselves are
-   available free to read in this repository; the purchase grants
-   commercial-use rights.
+   available free to read on the website; the purchase grants commercial-use
+   rights.
 2. **Seller.** Bassam S. Faraj Jr.
 3. **Prices and taxes.** Prices are shown at checkout or on your invoice, in
    the currency displayed. Any sales tax, VAT or similar tax is added where
